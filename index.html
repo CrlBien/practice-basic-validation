@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <main class="main-container">
+      <section class="header">
+        <h1>Registration Form</h1>
+      </section>
+      <section>
+        <form action="">
+          <label for="first-name">First Name</label>
+          <input
+            type="text"
+            name="first_name"
+            id="first-name"
+            maxlength="50"
+            placeholder="John"
+            required
+          />
+
+          <label for="last-name">Last Name</label>
+          <input
+            type="text"
+            name="last_name"
+            id="last-name"
+            maxlength="50"
+            placeholder="Doe"
+            required
+          />
+
+          <label for="e-mail">Email</label>
+          <input
+            type="email"
+            name="mail"
+            id="e-mail"
+            placeholder="johndoe@example.com"
+            required
+          />
+
+          <label for="phone-number">Phone Number</label>
+          <div class="phone-num-container">
+            <p>🇵🇭 +63</p>
+            <input type="tel" name="phone_number" id="phone-number" required />
+          </div>
+
+          <label for="password">Password</label>
+          <input type="password" name="pass_word" id="password" />
+
+          <label for="confirm-password">Confirm Password</label>
+          <input type="password" id="confirm-password" />
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
